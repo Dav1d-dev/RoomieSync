@@ -1,0 +1,68 @@
+<section class="intro">
+  <h1>Encuentra tu roomie</h1>
+  <p>Descubre personas que compartan tu estilo de vida.</p>
+</section>
+
+<div class="toolbar">
+  <h2>Explorar</h2>
+
+  <ion-button
+    routerLink="/preferencias"
+    size="small">
+    <ion-icon slot="start" name="options-outline"></ion-icon>
+    Filtros
+  </ion-button>
+</div>
+
+<p class="resultados">
+  {{ disponibles.length }} perfiles encontrados
+</p>
+
+@for (perfil of disponibles; track perfil.id) {
+  <article class="card">
+
+    <div class="perfil-header">
+      <avatar-rs [p]="perfil"></avatar-rs>
+
+      <div>
+        <h2>{{ perfil.nombre }}</h2>
+        <p class="precio">
+          {{ dinero(perfil.presupuesto) }}
+          <span>/ mes</span>
+        </p>
+      </div>
+    </div>
+
+    <p class="biografia">
+      {{ perfil.bio }}
+    </p>
+
+    <div class="etiquetas">
+      <span>
+        <ion-icon name="time-outline"></ion-icon>
+        {{ perfil.horario }}
+      </span>
+
+      <span>
+        <ion-icon name="paw-outline"></ion-icon>
+        {{ perfil.mascotas ? 'Acepta mascotas' : 'Sin mascotas' }}
+      </span>
+    </div>
+
+    <a class="ver-perfil"
+       [routerLink]="['/perfil', perfil.id]">
+      Ver perfil
+      <ion-icon name="chevron-forward-outline"></ion-icon>
+    </a>
+
+  </article>
+} @empty {
+  <div class="card">
+    <h2>Sin resultados</h2>
+    <p>Prueba cambiando tus preferencias de búsqueda.</p>
+
+    <ion-button routerLink="/preferencias">
+      Cambiar filtros
+    </ion-button>
+  </div>
+}

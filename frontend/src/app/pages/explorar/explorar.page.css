@@ -1,0 +1,76 @@
+.intro {
+  margin-bottom: 28px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toolbar ion-button {
+  min-height: 38px;
+  --border-radius: 12px;
+}
+
+.resultados {
+  margin: 4px 0 16px;
+  font-size: 14px;
+}
+
+.perfil-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.precio {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 17px;
+  margin-top: 4px;
+}
+
+.precio span {
+  color: var(--secondary);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.biografia {
+  margin: 16px 0;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.etiquetas span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.etiquetas ion-icon {
+  font-size: 17px;
+}
+
+.ver-perfil {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 15px;
+}

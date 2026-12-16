@@ -1,0 +1,51 @@
+.identidad {
+  text-align: center;
+  margin-top: 20px;
+  background: linear-gradient(var(--primary-light) 62px, white 62px);
+}
+
+.iniciales {
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  border: 4px solid white;
+  background: var(--primary);
+  color: white;
+  width: 84px;
+  height: 84px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.demo {
+  margin: 4px 0 12px;
+  color: var(--primary);
+  font-size: 13px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 8px;
+  margin: 20px 0;
+  color: var(--secondary);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+dd {
+  color: var(--text);
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+}
+
+a {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--primary);
+  font-weight: 600;
+}

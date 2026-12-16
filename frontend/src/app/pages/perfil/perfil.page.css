@@ -1,0 +1,95 @@
+.volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.volver ion-icon {
+  font-size: 22px;
+}
+
+.perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.perfil avatar-rs {
+  transform: scale(1.4);
+  margin: 18px 0 28px;
+}
+
+.perfil h1 {
+  margin-bottom: 12px;
+}
+
+.estado {
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.descripcion {
+  margin-top: 20px;
+  max-width: 320px;
+}
+
+.presupuesto {
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 14px;
+}
+
+.presupuesto span {
+  color: var(--secondary);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.preferencia {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+}
+
+.preferencia + .preferencia {
+  border-top: 1px solid var(--border);
+  padding-bottom: 0;
+}
+
+.preferencia p {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.preferencia strong {
+  font-size: 15px;
+  color: var(--text);
+}
+
+.icono {
+  width: 46px;
+  height: 46px;
+  background: var(--primary-light);
+  color: var(--primary);
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.icono ion-icon {
+  font-size: 23px;
+}

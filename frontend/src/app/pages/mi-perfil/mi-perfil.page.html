@@ -1,0 +1,21 @@
+<h1>Mi perfil</h1>
+<section class="card identidad">
+  <div class="iniciales" aria-hidden="true">AM</div>
+  <h2>Alex Medina</h2>
+  <p class="demo">Perfil de demostración</p>
+  <p>Estudio diseño y busco un lugar tranquilo para compartir cerca de la universidad.</p>
+</section>
+<section class="card">
+  <h2>Mis filtros de búsqueda</h2>
+  <dl>
+    <dt>Presupuesto máximo</dt>
+    <dd>{{ dinero(filtros.max) }} / mes</dd>
+    <dt>Horario</dt>
+    <dd>{{ filtros.horario === 'Todos' ? 'Cualquiera' : filtros.horario }}</dd>
+    <dt>Mascotas</dt>
+    <dd>{{ filtros.mascotas ? 'Solo si las aceptan' : 'Sin preferencia' }}</dd>
+  </dl>
+  <a routerLink="/preferencias">Ajustar preferencias
+    <ion-icon name="chevron-forward-outline" aria-hidden="true"></ion-icon>
+  </a>
+</section>

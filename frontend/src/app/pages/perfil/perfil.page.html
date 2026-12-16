@@ -1,0 +1,76 @@
+<a routerLink="/" class="volver">
+  <ion-icon name="arrow-back-outline"></ion-icon>
+  Volver a explorar
+</a>
+
+@if (perfil) {
+
+  <section class="card perfil">
+    <avatar-rs [p]="perfil"></avatar-rs>
+
+    <h1>{{ perfil.nombre }}</h1>
+
+    <span class="estado">
+      Buscando roomie
+    </span>
+
+    <p class="descripcion">
+      {{ perfil.bio }}
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Presupuesto mensual</h2>
+
+    <div class="presupuesto">
+      {{ dinero(perfil.presupuesto) }}
+      <span>/ mes</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Preferencias de convivencia</h2>
+
+    <div class="preferencia">
+      <div class="icono">
+        <ion-icon name="time-outline"></ion-icon>
+      </div>
+
+      <div>
+        <p>Horario habitual</p>
+        <strong>{{ perfil.horario }}</strong>
+      </div>
+    </div>
+
+    <div class="preferencia">
+      <div class="icono">
+        <ion-icon name="paw-outline"></ion-icon>
+      </div>
+
+      <div>
+        <p>Mascotas</p>
+        <strong>
+          {{ perfil.mascotas
+            ? 'Acepta mascotas'
+            : 'Prefiere vivir sin mascotas' }}
+        </strong>
+      </div>
+    </div>
+  </section>
+
+  <ion-button expand="block" routerLink="/">
+    Seguir explorando
+  </ion-button>
+
+} @else {
+
+  <section class="card">
+    <h2>Perfil no encontrado</h2>
+    <p>El usuario seleccionado no está disponible.</p>
+
+    <ion-button routerLink="/">
+      Volver al inicio
+    </ion-button>
+  </section>
+
+}

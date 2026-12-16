@@ -1,0 +1,25 @@
+<ion-app><div class="scroll"><main>
+<header><a routerLink="/" aria-label="Inicio"><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="10" fill="#087d76"/><path d="M6 15L16 7L26 15V24H6Z" fill="white"/><circle cx="13" cy="16" r="2" fill="#087d76"/><circle cx="19" cy="16" r="2" fill="#087d76"/><path d="M12 20Q16 24 20 20" fill="none" stroke="#087d76" stroke-width="1.6"/></svg>Roomie<span>Sync</span></a></header>
+<router-outlet (activate)="volverArriba()"/></main></div>
+<nav aria-label="Navegación principal">
+  <div class="opciones">
+    <a routerLink="/" [class.activa]="!enPreferencias && !enMiPerfil"
+       [attr.aria-current]="!enPreferencias && !enMiPerfil ? 'location' : null">
+      <ion-icon name="compass-outline" aria-hidden="true"></ion-icon>
+      Explorar
+    </a>
+    <a routerLink="/preferencias" [class.activa]="enPreferencias"
+       [attr.aria-current]="enPreferencias ? 'page' : null">
+      <ion-icon name="options-outline" aria-hidden="true"></ion-icon>
+      Preferencias
+    </a>
+    <a routerLink="/mi-perfil" [class.activa]="enMiPerfil"
+       [attr.aria-current]="enMiPerfil ? 'page' : null">
+      <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+      Mi perfil
+    </a>
+  </div>
+</nav>
+</ion-app>
+
+

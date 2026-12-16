@@ -1,0 +1,58 @@
+ion-app {
+  display: flex;
+  flex-direction: column;
+}
+
+.scroll {
+  flex: 1;
+  min-height: 0;
+  height: auto;
+}
+
+nav {
+  flex: none;
+  background: white;
+  border-top: 1px solid var(--border);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  box-shadow: 0 -4px 16px rgb(23 43 66 / 5%);
+  z-index: 1;
+}
+
+.opciones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 520px;
+  margin: auto;
+}
+
+nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--secondary);
+}
+
+nav ion-icon {
+  font-size: 23px;
+  padding: 4px 21px;
+  border-radius: 22px;
+}
+
+nav .activa {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.activa ion-icon {
+  background: var(--primary-light);
+}
+
+nav a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -3px;
+}
+

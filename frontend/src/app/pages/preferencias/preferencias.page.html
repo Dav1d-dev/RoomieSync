@@ -1,0 +1,101 @@
+<a routerLink="/" class="volver">
+  <ion-icon name="arrow-back-outline"></ion-icon>
+  Volver a explorar
+</a>
+
+<h1>Mis preferencias</h1>
+
+<p class="introduccion">
+  Personaliza tu búsqueda y encuentra personas
+  compatibles contigo.
+</p>
+
+<form #formulario="ngForm"
+      (ngSubmit)="formulario.valid && aplicar()">
+
+  <section class="card">
+
+    <div class="campo">
+      <label for="presupuesto">
+        Presupuesto mensual máximo
+      </label>
+
+      <div class="entrada">
+        <span>RD$</span>
+
+        <input
+          id="presupuesto"
+          type="number"
+          name="presupuesto"
+          [(ngModel)]="preferencias.max"
+          #presupuesto="ngModel"
+          required
+          min="1"
+          max="99999999"
+          placeholder="15000">
+      </div>
+
+      @if (presupuesto.invalid && presupuesto.touched) {
+        <p class="error">
+          Introduce un presupuesto válido mayor que cero.
+        </p>
+      }
+    </div>
+
+    <div class="campo">
+      <label for="horario">
+        Horario habitual
+      </label>
+
+      <select
+        id="horario"
+        name="horario"
+        [(ngModel)]="preferencias.horario">
+
+        <option value="Todos">Cualquier horario</option>
+        <option value="Diurno">Diurno</option>
+        <option value="Nocturno">Nocturno</option>
+        <option value="Mixto">Mixto</option>
+
+      </select>
+    </div>
+
+    <div class="mascotas">
+      <div>
+        <label for="mascotas">
+          Aceptación de mascotas
+        </label>
+
+        <p>Mostrar solo personas que acepten mascotas.</p>
+      </div>
+
+      <input
+        id="mascotas"
+        type="checkbox"
+        name="mascotas"
+        [(ngModel)]="preferencias.mascotas">
+    </div>
+
+  </section>
+
+  <ion-button
+    expand="block"
+    type="submit"
+    [disabled]="formulario.invalid">
+
+    <ion-icon
+      slot="start"
+      name="checkmark-outline">
+    </ion-icon>
+
+    Aplicar filtros
+  </ion-button>
+
+  <button
+    type="button"
+    class="restablecer"
+    (click)="restablecer()">
+    Restablecer preferencias
+  </button>
+
+</form>

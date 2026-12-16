@@ -1,0 +1,14 @@
+<svg viewBox="0 0 100 100" aria-hidden="true" [style.background]="p.color">
+  <circle cx="50" cy="44" [attr.r]="p.id===3?35:29" fill="#26233b"/>
+  @if(p.id===1){<rect x="21" y="42" width="58" height="46" rx="12" fill="#26233b"/>}
+  <path d="M10 106Q13 74 50 74T90 106" [attr.fill]="['','#087878','#424d87','#ac476b','#176e91'][p.id]"/>
+  <g [attr.fill]="['','#c77b53','#a75b3e','#754232','#e3a277'][p.id]">
+  <rect x="42" y="58" width="16" height="26" rx="8"/>
+  <circle cx="29" cy="51" r="6"/><circle cx="71" cy="51" r="6"/>
+  <rect x="29" y="24" width="42" height="48" rx="21"/></g>
+  <path d="M26 45Q27 13 53 17Q76 20 74 45Q63 42 56 30Q46 40 26 45" fill="#26233b"/>
+  @if(p.id===1){<circle cx="62" cy="17" r="12" fill="#26233b"/>}
+  @if(p.id===2||p.id===3){<g stroke="#26233b" fill="none" stroke-width="1.8"><circle cx="41" cy="50" r="8"/><circle cx="59" cy="50" r="8"/></g>}
+  <g fill="#201b30"><circle cx="41" cy="50" r="2"/><circle cx="59" cy="50" r="2"/></g>
+  <path d="M45 60Q50 65 55 60" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
